@@ -1,0 +1,147 @@
+{
+  "lockfile-version": 1,
+  "manifest": {
+    "schema-version": "1.11.0",
+    "install": {
+      "openjdk": {
+        "pkg-path": "openjdk",
+        "version": "17"
+      }
+    },
+    "hook": {},
+    "profile": {},
+    "options": {}
+  },
+  "packages": [
+    {
+      "attr_path": "openjdk",
+      "broken": false,
+      "derivation": "/nix/store/1jldqhb57spsrjsj0m7bly7fff9hlh1d-zulu17.34.19-ca-jdk-17.0.3.drv",
+      "description": "The open-source Java Development Kit",
+      "install_id": "openjdk",
+      "license": "GPL-2.0-only",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=2788904d26dda6cfa1921c5abb7a2466ffe3cb8c",
+      "name": "zulu17.34.19-ca-jdk-17.0.3",
+      "pname": "openjdk",
+      "rev": "2788904d26dda6cfa1921c5abb7a2466ffe3cb8c",
+      "rev_count": 428801,
+      "rev_date": "2022-11-22T18:11:15Z",
+      "scrape_date": "2024-06-13T19:38:58Z",
+      "stabilities": [
+        "unstable",
+        "staging",
+        "stable",
+        "lts"
+      ],
+      "unfree": false,
+      "version": "17.0.3",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/qavlq0b8z3bs5hzs1h9brrkb707mbzqd-zulu17.34.19-ca-jdk-17.0.3"
+      },
+      "system": "aarch64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "openjdk",
+      "broken": false,
+      "derivation": "/nix/store/b7gqwm404w2dpkjlf197ddhd4kqmv54p-openjdk-17.0.4+8.drv",
+      "description": "The open-source Java Development Kit",
+      "install_id": "openjdk",
+      "license": "GPL-2.0-only",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=2788904d26dda6cfa1921c5abb7a2466ffe3cb8c",
+      "name": "openjdk-17.0.4+8",
+      "pname": "openjdk",
+      "rev": "2788904d26dda6cfa1921c5abb7a2466ffe3cb8c",
+      "rev_count": 428801,
+      "rev_date": "2022-11-22T18:11:15Z",
+      "scrape_date": "2024-06-13T19:38:58Z",
+      "stabilities": [
+        "unstable",
+        "staging",
+        "stable",
+        "lts"
+      ],
+      "unfree": false,
+      "version": "17.0.4+8",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "debug": "/nix/store/qmg4ch84l7fjmn8rx0bsg9w6fgc3i5rm-openjdk-17.0.4+8-debug",
+        "out": "/nix/store/xkn03khzl1rsn2wc2377a9nfbvfdrfc8-openjdk-17.0.4+8"
+      },
+      "system": "aarch64-linux",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "openjdk",
+      "broken": false,
+      "derivation": "/nix/store/d41r5m08wwjvxrp97hmap1kzmd269p4z-zulu17.34.19-ca-jdk-17.0.3.drv",
+      "description": "The open-source Java Development Kit",
+      "install_id": "openjdk",
+      "license": "GPL-2.0-only",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=2788904d26dda6cfa1921c5abb7a2466ffe3cb8c",
+      "name": "zulu17.34.19-ca-jdk-17.0.3",
+      "pname": "openjdk",
+      "rev": "2788904d26dda6cfa1921c5abb7a2466ffe3cb8c",
+      "rev_count": 428801,
+      "rev_date": "2022-11-22T18:11:15Z",
+      "scrape_date": "2024-06-13T19:38:58Z",
+      "stabilities": [
+        "unstable",
+        "staging",
+        "stable",
+        "lts"
+      ],
+      "unfree": false,
+      "version": "17.0.3",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "out": "/nix/store/ig1l40mcwp53fv635zvpg1xa8621kik3-zulu17.34.19-ca-jdk-17.0.3"
+      },
+      "system": "x86_64-darwin",
+      "group": "toplevel",
+      "priority": 5
+    },
+    {
+      "attr_path": "openjdk",
+      "broken": false,
+      "derivation": "/nix/store/vn2fdvz31i75gkhmy4xlcakphsv2d13l-openjdk-17.0.4+8.drv",
+      "description": "The open-source Java Development Kit",
+      "install_id": "openjdk",
+      "license": "GPL-2.0-only",
+      "locked_url": "https://github.com/flox/nixpkgs?rev=2788904d26dda6cfa1921c5abb7a2466ffe3cb8c",
+      "name": "openjdk-17.0.4+8",
+      "pname": "openjdk",
+      "rev": "2788904d26dda6cfa1921c5abb7a2466ffe3cb8c",
+      "rev_count": 428801,
+      "rev_date": "2022-11-22T18:11:15Z",
+      "scrape_date": "2024-06-13T19:38:58Z",
+      "stabilities": [
+        "unstable",
+        "staging",
+        "stable",
+        "lts"
+      ],
+      "unfree": false,
+      "version": "17.0.4+8",
+      "outputs_to_install": [
+        "out"
+      ],
+      "outputs": {
+        "debug": "/nix/store/17m7c3fnxrs7wav578dqz2hhlw3wj83k-openjdk-17.0.4+8-debug",
+        "out": "/nix/store/ca5zjmdcha9wa4gfvw7vhmz5wkr1ra66-openjdk-17.0.4+8"
+      },
+      "system": "x86_64-linux",
+      "group": "toplevel",
+      "priority": 5
+    }
+  ]
+}

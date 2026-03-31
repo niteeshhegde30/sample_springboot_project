@@ -35,3 +35,9 @@ out/
 
 ### VS Code ###
 .vscode/
+
+### Flox ###
+.flox/*
+!.flox/env/
+!.flox/env/manifest.toml
+!.flox/env/manifest.lock
